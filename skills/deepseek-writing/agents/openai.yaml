@@ -1,0 +1,6 @@
+interface:
+  display_name: "DeepSeek Writing"
+  short_description: "Brief-first prose drafting through DeepSeek"
+  default_prompt: "Use $deepseek-writing to prepare context, have DeepSeek produce a writing brief for confirmation, then let DeepSeek produce the final text."
+policy:
+  allow_implicit_invocation: true
