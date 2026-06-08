@@ -1,0 +1,6 @@
+interface:
+  display_name: "Publish Skill"
+  short_description: "Publish local Codex skills to a GitHub skills repo"
+  default_prompt: "Use $publish-skill to publish a local skill into my GitHub skills repository under skills/<skill-name>/."
+policy:
+  allow_implicit_invocation: true
